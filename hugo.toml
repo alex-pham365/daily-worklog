@@ -1,0 +1,18 @@
+baseURL = 'https://alex-pham365.github.io/daily-worklog/'
+title = 'Daily Worklog'
+theme = 'ananke'
+defaultContentLanguage = 'vi'
+defaultContentLanguageInSubdir = false
+
+[languages]
+  [languages.vi]
+    languageName = 'VI'
+    languageCode = 'vi-vn'
+    weight = 1
+    title = 'Nhật ký công việc'
+
+  [languages.en]
+    languageName = 'EN'
+    languageCode = 'en-us'
+    weight = 2
+    title = 'Daily Worklog'
